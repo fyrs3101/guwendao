@@ -1,0 +1,9 @@
+#!name=古文岛
+#!desc=chxm1023 古文岛解锁
+#!author=chxm1023
+
+[MITM]
+hostname = %APPEND% *.guwendao.com, *.guwendao.net
+
+[Script]
+古文岛 = type=http-response,pattern=^https?://.*guwendao\.(com|net)\/(api\/user\/getVip|router\/user\/getUserInfo),script-path=https://raw.githubusercontent.com/chxm1023/Rewrite/main/guwendao.js,requires-body=true
